@@ -18,11 +18,13 @@ Inspired by [fallow](https://github.com/fallow-rs/fallow) (JS/TS), adapted for P
 
 ## Install
 
+Hallow needs Python 3.11 or newer. Install it from GitHub:
+
 ```bash
-pip install hallow
+pip install git+https://github.com/sarob/hallow.git
 ```
 
-Or from source:
+Or from a clone, for development:
 
 ```bash
 git clone https://github.com/sarob/hallow.git
